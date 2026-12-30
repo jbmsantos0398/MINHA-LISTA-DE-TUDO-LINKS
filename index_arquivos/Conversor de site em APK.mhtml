@@ -1,0 +1,211 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: file:///C:/Users/SANTOS-1/Desktop/conversor-de-site-em-apk%20(2).html
+Subject: Conversor de site em APK
+Date: Wed, 30 Dec 2026 12:00:06 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--KgXuYAAfCWsI4b9uk6ZJRTc8bNIyJlrGr1RsFFejHA----"
+
+
+------MultipartBoundary--KgXuYAAfCWsI4b9uk6ZJRTc8bNIyJlrGr1RsFFejHA----
+Content-Type: text/html
+Content-ID: <frame-6E6F84FB95DECFD69EB5CEAD29E07532@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/Users/SANTOS-1/Desktop/conversor-de-site-em-apk%20(2).html
+
+<!DOCTYPE html><html lang=3D"pt-BR" style=3D"--app: #0008ff;"><head><meta h=
+ttp-equiv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8"><link rel=
+=3D"stylesheet" type=3D"text/css" href=3D"cid:css-ae5e1c27-c07a-455b-9f13-8=
+618dfa27401@mhtml.blink" />
+<meta name=3D"viewport" content=3D"width=3Ddevice-width,initial-scale=3D1">
+<title>Conversor de site em APK</title>
+</head><body><main>
+<form id=3D"f" novalidate=3D"">
+<h1>Conversor de site em APK</h1>
+<p>Transforme um site em aplicativo Android. O APK =C3=A9 montado neste apa=
+relho: nada =C3=A9 enviado para a internet.</p>
+<fieldset><legend>De onde vem o site</legend><div class=3D"modo">
+<label class=3D"op"><input type=3D"radio" name=3D"modo" id=3D"mLink" value=
+=3D"link" checked=3D"">Link na internet</label>
+<label class=3D"op"><input type=3D"radio" name=3D"modo" id=3D"mArq" value=
+=3D"arquivos">Meus arquivos</label></div></fieldset>
+<div class=3D"c" id=3D"cLink"><label for=3D"url">Link do site</label><input=
+ type=3D"text" id=3D"url" inputmode=3D"url" autocapitalize=3D"off" autocomp=
+lete=3D"url" placeholder=3D"https://meusite.com.br"></div>
+
+<div class=3D"c"><label for=3D"nome">Nome do aplicativo</label><input type=
+=3D"text" id=3D"nome" maxlength=3D"40" placeholder=3D"Meu app"></div>
+<div class=3D"c"><label for=3D"icone">=C3=8Dcone (opcional)</label><input t=
+ype=3D"file" id=3D"icone" accept=3D"image/*"><small>Uma imagem quadrada fic=
+a melhor. Sem imagem, uso a primeira letra do nome.</small></div>
+<div class=3D"c"><label for=3D"cor">Cor do aplicativo</label><input type=3D=
+"color" id=3D"cor" value=3D"#1a5adc"></div>
+<details><summary>Mais op=C3=A7=C3=B5es</summary>
+<div class=3D"c"><label for=3D"pacote">Identificador do app</label><input t=
+ype=3D"text" id=3D"pacote" autocapitalize=3D"off" spellcheck=3D"false"><sma=
+ll>Precisa ser =C3=BAnico. Mantenha o mesmo para atualizar um app j=C3=A1 i=
+nstalado.</small></div>
+<div class=3D"dupla c"><div><label for=3D"vn">Vers=C3=A3o</label><input typ=
+e=3D"text" id=3D"vn" value=3D"1.0" maxlength=3D"20"></div><div><label for=
+=3D"vc">N=C3=BAmero interno</label><input type=3D"number" id=3D"vc" value=
+=3D"1" min=3D"1" max=3D"2100000000"></div></div>
+<div class=3D"c"><label for=3D"ori">Orienta=C3=A7=C3=A3o da tela</label><se=
+lect id=3D"ori"><option value=3D"livre">Livre</option><option value=3D"retr=
+ato">Em p=C3=A9</option><option value=3D"paisagem">Deitada</option></select=
+></div>
+<label class=3D"op"><input type=3D"checkbox" id=3D"cheia">Tela cheia, sem a=
+s barras do Android</label>
+<label class=3D"op"><input type=3D"checkbox" id=3D"fora" checked=3D"">Abrir=
+ links de outros sites no navegador</label>
+<div class=3D"c" style=3D"margin-top:16px"><b>Chave de assinatura</b><small=
+ style=3D"margin-bottom:10px">O Android s=C3=B3 aceita uma atualiza=C3=A7=
+=C3=A3o feita com a mesma chave. Guarde uma c=C3=B3pia e n=C3=A3o a compart=
+ilhe.</small>
+<button type=3D"button" id=3D"exp">Salvar c=C3=B3pia da chave</button><labe=
+l for=3D"imp" style=3D"margin-top:14px">Usar uma chave salva</label><input =
+type=3D"file" id=3D"imp"></div></details>
+<button id=3D"gerar">Gerar APK</button><p id=3D"estado" role=3D"status"></p=
+>
+</form>
+<aside><div class=3D"fone" aria-hidden=3D"true"><i></i><div><canvas id=3D"p=
+revia" width=3D"288" height=3D"288"></canvas><b id=3D"pNome">CINE PRETO</b>=
+</div></div>
+<section><h2>Para instalar</h2><ol><li>Leve o APK para o celular, se ele fo=
+i gerado no computador.</li><li>Toque no arquivo e autorize a instala=C3=A7=
+=C3=A3o de fontes desconhecidas quando o Android pedir.</li><li>Funciona no=
+ Android 8 ou mais novo.</li></ol></section></aside>
+</main>
+
+
+</body></html>
+------MultipartBoundary--KgXuYAAfCWsI4b9uk6ZJRTc8bNIyJlrGr1RsFFejHA----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-ae5e1c27-c07a-455b-9f13-8618dfa27401@mhtml.blink
+
+@charset "utf-8";
+
+:root { color-scheme: light dark; --bg: light-dark(#fff,#120d0b); --ink: li=
+ght-dark(#111,#f6efec); --fraco: light-dark(#5c5653,#b5aaa5); --linha: ligh=
+t-dark(#8b8480,#80746e); --campo: light-dark(#fff,#1e1714); --erro: light-d=
+ark(#b3200a,#ff9a80); --app: #1a5adc; }
+
+* { box-sizing: border-box; min-width: 0px; }
+
+body { margin: 0px; background: var(--bg); color: var(--ink); font: 16px / =
+1.5 "Instrument Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-s=
+erif; }
+
+main { display: grid; grid-template-columns: minmax(0px, 1.25fr) minmax(0px=
+, 1fr); min-height: 100vh; }
+
+form { padding: clamp(20px, 4vw, 56px); max-width: 760px; width: 100%; just=
+ify-self: end; }
+
+h1 { font-size: clamp(32px, 4.4vw, 48px); line-height: 1.05; letter-spacing=
+: -0.02em; margin: 0px 0px 12px; text-wrap: balance; }
+
+h1 + p { margin: 0px 0px 28px; color: var(--fraco); max-width: 56ch; }
+
+label, legend { display: block; font-weight: 600; margin: 0px 0px 6px; padd=
+ing: 0px; }
+
+fieldset { border: 0px; padding: 0px; margin: 0px 0px 22px; }
+
+.c { margin: 0px 0px 22px; }
+
+small { display: block; font-size: 14px; color: var(--fraco); margin-top: 6=
+px; }
+
+input[type=3D"text"], input[type=3D"number"], select { width: 100%; height:=
+ 48px; padding: 0px 12px; font: inherit; color: inherit; background: var(--=
+campo); border: 1px solid var(--linha); border-radius: 6px; }
+
+input[type=3D"color"] { width: 64px; height: 48px; padding: 4px; background=
+: var(--campo); border: 1px solid var(--linha); border-radius: 6px; }
+
+input[type=3D"file"] { font-style: inherit; font-variant: inherit; font-wei=
+ght: inherit; font-stretch: inherit; line-height: inherit; font-family: inh=
+erit; font-optical-sizing: inherit; font-size-adjust: inherit; font-kerning=
+: inherit; font-feature-settings: inherit; font-variation-settings: inherit=
+; font-language-override: inherit; font-size: 15px; width: 100%; padding: 8=
+px 0px; }
+
+input[type=3D"file"]::file-selector-button { font-style: inherit; font-vari=
+ant: inherit; font-stretch: inherit; font-size: inherit; line-height: inher=
+it; font-family: inherit; font-optical-sizing: inherit; font-size-adjust: i=
+nherit; font-kerning: inherit; font-feature-settings: inherit; font-variati=
+on-settings: inherit; font-language-override: inherit; font-weight: 600; mi=
+n-height: 44px; padding: 0px 14px; margin-right: 12px; border: 1px solid va=
+r(--linha); border-radius: 6px; background: var(--campo); color: inherit; }
+
+input[type=3D"checkbox"], input[type=3D"radio"] { width: 20px; height: 20px=
+; accent-color: rgb(217, 58, 16); flex: 0 0 auto; margin: 0px; }
+
+.op { display: flex; gap: 10px; align-items: center; min-height: 44px; font=
+-weight: 400; margin: 0px; }
+
+.dupla { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+.modo { display: flex; gap: 4px 24px; flex-wrap: wrap; }
+
+button, .baixar { font-style: inherit; font-variant: inherit; font-stretch:=
+ inherit; font-size: inherit; line-height: inherit; font-family: inherit; f=
+ont-optical-sizing: inherit; font-size-adjust: inherit; font-kerning: inher=
+it; font-feature-settings: inherit; font-variation-settings: inherit; font-=
+language-override: inherit; font-weight: 700; min-height: 48px; padding: 0p=
+x 18px; border-radius: 6px; border: 1px solid var(--linha); background: var=
+(--campo); color: inherit; cursor: pointer; }
+
+#gerar { width: 100%; min-height: 56px; font-size: 18px; background: rgb(25=
+5, 74, 28); border-color: rgb(255, 74, 28); color: rgb(18, 13, 11); }
+
+button:disabled { opacity: 0.6; cursor: wait; }
+
+:focus-visible { outline: 3px solid rgb(255, 74, 28); outline-offset: 2px; =
+}
+
+details { border-top: 1px solid var(--linha); margin: 0px 0px 22px; }
+
+summary { padding: 14px 0px; font-weight: 600; cursor: pointer; }
+
+#estado { margin: 16px 0px 0px; overflow-wrap: anywhere; }
+
+#estado.erro { color: var(--erro); font-weight: 600; }
+
+.baixar { display: grid; place-items: center; text-decoration: none; text-a=
+lign: center; background: var(--ink); color: var(--bg); margin-top: 12px; p=
+adding: 12px; }
+
+aside { background: rgb(255, 74, 28); color: rgb(18, 13, 11); padding: clam=
+p(20px, 4vw, 56px); display: flex; flex-direction: column; align-items: cen=
+ter; justify-content: center; gap: 28px; }
+
+.fone { width: min(270px, 78%); aspect-ratio: 9 / 18; border-radius: 34px; =
+border: 9px solid rgb(18, 13, 11); background: rgb(255, 217, 204); display:=
+ flex; flex-direction: column; overflow: hidden; }
+
+.fone i { display: block; height: 28px; background: var(--app); }
+
+.fone div { margin: auto; text-align: center; padding: 12px; max-width: 100=
+%; }
+
+canvas { width: 96px; height: 96px; border-radius: 50%; }
+
+.fone b { display: block; margin-top: 8px; font-weight: 600; overflow-wrap:=
+ anywhere; }
+
+ol { margin: 0px; padding-left: 22px; max-width: 44ch; }
+
+li { margin: 6px 0px; }
+
+h2 { font-size: 22px; margin: 0px 0px 8px; line-height: 1.2; }
+
+[hidden] { display: none !important; }
+
+@media (max-width: 800px) {
+  main { grid-template-columns: minmax(0px, 1fr); }
+  form { justify-self: start; }
+}
+------MultipartBoundary--KgXuYAAfCWsI4b9uk6ZJRTc8bNIyJlrGr1RsFFejHA------
